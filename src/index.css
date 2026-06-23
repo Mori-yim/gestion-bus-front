@@ -1,0 +1,55 @@
+/* src/index.css */
+
+/* ================================================================
+   TAILWIND CSS - Directives de base
+   ================================================================
+   @tailwind base     : styles de reset (normalize)
+   @tailwind components: classes de composants Tailwind
+   @tailwind utilities : toutes les classes utilitaires (flex, p-4, etc.)
+   ================================================================ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ================================================================
+   STYLES GLOBAUX PERSONNALISÉS
+   ================================================================ */
+
+/* Police par défaut */
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar personnalisée (navigateurs Webkit) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Transition fluide sur tous les éléments interactifs */
+button, a, input, select, textarea {
+  transition-property: color, background-color, border-color, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Focus visible pour l'accessibilité */
+*:focus-visible {
+  outline: 2px solid #f97316;
+  outline-offset: 2px;
+}
