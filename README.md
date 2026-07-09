@@ -1,5 +1,5 @@
 # gestion-bus-front
-# 🚌 BusCam Frontend — React 18 + Vite
+# BusCam Frontend — React 18 + Vite
 
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat&logo=vite)](https://vitejs.dev/)
@@ -11,7 +11,7 @@ Interface utilisateur de la plateforme **BusCam** — réservation de billets de
 
 ---
 
-## 📋 Table des Matières
+##  Table des Matières
 
 - [À propos](#-à-propos)
 - [Technologies](#-technologies)
@@ -25,7 +25,7 @@ Interface utilisateur de la plateforme **BusCam** — réservation de billets de
 
 ---
 
-## 📖 À propos
+##  À propos
 
 BusCam Frontend est une Single Page Application (SPA) React qui propose :
 - **Recherche de trajets** par ville, date et nombre de places
@@ -37,7 +37,7 @@ BusCam Frontend est une Single Page Application (SPA) React qui propose :
 
 ---
 
-## 🛠️ Technologies
+##  Technologies
 
 | Technologie | Version | Usage |
 |------------|---------|-------|
@@ -54,7 +54,7 @@ BusCam Frontend est une Single Page Application (SPA) React qui propose :
 
 ---
 
-## 📱 Pages & Fonctionnalités
+##  Pages & Fonctionnalités
 
 | Page | Route | Accès | Description |
 |------|-------|-------|-------------|
@@ -68,7 +68,7 @@ BusCam Frontend est une Single Page Application (SPA) React qui propose :
 
 ---
 
-## ✅ Prérequis
+##  Prérequis
 
 - **Node.js 18+** — `node -v`
 - **npm** — `npm -v`
@@ -76,7 +76,7 @@ BusCam Frontend est une Single Page Application (SPA) React qui propose :
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ```bash
 # 1. Cloner le repository
@@ -97,7 +97,7 @@ npm run build
 
 ---
 
-## ⚙️ Variables d'environnement
+## Variables d'environnement
 
 Créer un fichier `.env.local` à la racine :
 
@@ -112,7 +112,7 @@ VITE_API_URL=https://votre-api.railway.app/api/v1
 
 ---
 
-## 🗂️ Structure du projet
+## Structure du projet
 
 ```
 buscam-frontend/
@@ -146,7 +146,7 @@ buscam-frontend/
 
 ---
 
-## 🔑 Concepts React illustrés
+## Concepts React illustrés
 
 ### Context API — AuthContext
 ```jsx
@@ -180,16 +180,16 @@ function ProtectedRoute({ children }) {
 
 ---
 
-## 👥 Comptes de démonstration
+## Comptes de démonstration
 
 | Rôle | Email | Mot de passe |
 |------|-------|-------------|
-| 👔 Admin | admin@buscam.cm | Admin123! |
-| 👤 Client | jean.kamga@gmail.com | Client123! |
+|  Admin | admin@buscam.cm | Admin123! |
+|  Client | jean.kamga@gmail.com | Client123! |
 
 ---
 
-## ☁️ Déploiement Vercel
+##  Déploiement Vercel
 
 ```bash
 # 1. Pousser sur GitHub
@@ -210,11 +210,11 @@ VITE_API_URL=https://votre-api.railway.app/api/v1
 
 ---
 
-## 👨‍💻 Auteur
+##  Auteur
 
 **Mori (YIMFACK MORINO)**
-- 🎓 Étudiant en Licence DAP — Université de Douala, Cameroun
-- 🐙 GitHub : [@Mori-yim](https://github.com/Mori-yim)
+-  Étudiant en Licence DAP — Université de Douala, Cameroun
+-  GitHub : [@Mori-yim](https://github.com/Mori-yim)
 
 ---
 
